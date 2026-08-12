@@ -1,4 +1,43 @@
 ---
+## 2.1.0 - 2026-08-12
+
+
+### New features
+
+- Implement port-forwarding protocol v2 ([MEN-5902](https://northerntech.atlassian.net/browse/MEN-5902))
+
+### Improvements
+
+- Lower cyclometic complexity of TCPPortforwarder
+
+### Dependency updates
+
+- Bump tests/mender_server from `6f6268a` to `e7f2391`
+- Bump golang from 1.25.4 to 1.25.5
+- Bump the golang-dependencies group across 1 directory with 5 updates
+- Bump golang from 1.25.5 to 1.25.6
+- Bump the golang-dependencies group with 2 updates
+- Bump golang from 1.25.6 to 1.26.0
+- Bump tests/mender_server from `e7f2391` to `8b44798`
+- Bump golang from 1.26.0 to 1.26.1
+- Bump tests/mender_server from `55603bd` to `9dcb9a7`
+- Bump golang from 1.26.1 to 1.26.2
+- Bump tests/mender_server from `9dcb9a7` to `152f6d5`
+- Bump golang from 1.26.2 to 1.26.4
+- Bump busybox from 1.37.0 to 1.38.0
+- Bump tests/mender_server from `152f6d5` to `b57b5a0`
+- Bump tests/mender_server from `b57b5a0` to `ae3a82a`
+- Bump golang from 1.26.4 to 1.26.5
+- Bump tests/mender_server from `ae3a82a` to `5bf994a`
+
+---
+### All tickets resolved in this release
+
+| Ticket |
+|---|
+| [MEN-5902](https://northerntech.atlassian.net/browse/MEN-5902) |
+
+
 ## 2.0.0 - 2025-11-11
 
 
